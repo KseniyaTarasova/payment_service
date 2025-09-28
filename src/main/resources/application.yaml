@@ -1,1 +1,13 @@
-spring.application.name=PaymentService
+spring:
+  data:
+    mongodb:
+      uri: mongodb://user:password@localhost:27017/payment_db?authSource=admin
+
+  liquibase:
+    change-log: classpath:/db/changelog/db.changelog-master.yaml
+
+random_number:
+    url: http://www.randomnumberapi.com/api/v1.0/random
+    min: 1
+    max: 100
+    count: 1
